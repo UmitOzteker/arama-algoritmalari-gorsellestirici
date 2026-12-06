@@ -3,8 +3,6 @@
 **UCS · IDS · BDS · A\* · SMA\* · RBFS** algoritmalarını aynı graf üzerinde adım adım çalıştıran ve
 görselleştiren bir masaüstü uygulaması.
 
-> *Yapay Zekâya Giriş — 3. Proje*
-
 ![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)
 ![GUI](https://img.shields.io/badge/GUI-tkinter-orange)
 ![Bağımlılık](https://img.shields.io/badge/ek%20k%C3%BCt%C3%BCphane-yok-brightgreen)
